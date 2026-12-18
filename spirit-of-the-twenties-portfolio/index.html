@@ -4,96 +4,326 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Spirit Of The Twenties Audio</title>
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Spirit Of The Twenties Audio — Original music composition, sound design and SFX for films, games and audiovisual projects.">
+
+  <title>Music | Spirit Of The Twenties Audio</title>
+
   <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-  <header>
-    <div class="logo">SOTTAUDIO.</div>
-    <nav>
+  <!-- NAVIGATION -->
+  <header class="navbar">
+    <a href="#home" class="logo">
+      <span class="logo-mark">S</span>
+      <span class="logo-name">SPIRIT OF THE<br>TWENTIES AUDIO</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav-links" id="navLinks">
       <a href="#home">Home</a>
       <a href="#about">About</a>
       <a href="#music">Music</a>
-      <a href="#sfx">SFX</a>
-      <a href="#contact">Contact</a>
+      <a href="#sound-design">Sound Design</a>
+      <a href="#contact" class="nav-contact">Contact ↗</a>
     </nav>
   </header>
 
-  <section class="hero" id="home">
-    <p>INDEPENDENT AUDIO PRODUCTION STUDIO</p>
-    <h1>Sound That Tells<br>Stories.</h1>
-    <p>
-      Original Music Composition, Sound Design
-      and Audio Production for visual media.
-    </p>
-  </section>
 
-  <section id="about">
-    <h2>About Us</h2>
-    <p>
-      Spirit Of The Twenties Audio is an independent
-      audio production studio specializing in original
-      music composition and sound design.
-    </p>
-  </section>
+  <!-- HERO -->
+  <main>
 
-  <section id="music">
-    <h2>Music Composition</h2>
-    <p>Selected original music productions.</p>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
 
-    <div class="track">
-      <img src="assets/images/track1.jpg" alt="Track artwork">
-      <div class="track-info">
-        <h3>Project Title One</h3>
-        <p>Original Soundtrack</p>
-        <audio controls preload="none">
-          <source src="assets/audio/music1.mp3"
-                  type="audio/mpeg">
-        </audio>
+      <div class="hero-content">
+        <span class="eyebrow">INDEPENDENT AUDIO PRODUCTION STUDIO</span>
+
+        <h1>
+          SOUND IS<br>
+          <span>EMOTION.</span>
+        </h1>
+
+        <p>
+          Original music composition and sound design
+          for stories worth hearing.
+        </p>
+
+        <a href="#music" class="gold-button">
+          EXPLORE OUR WORK <span>↗</span>
+        </a>
+      </div>
+
+      <div class="hero-bottom">
+        <span>COMPOSITION · SOUND DESIGN · SFX</span>
+        <span>EST. SPIRIT OF THE TWENTIES</span>
+      </div>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about section-padding" id="about">
+
+      <div class="section-label">
+        <span>01 / ABOUT US</span>
+        <span class="line"></span>
+      </div>
+
+      <div class="about-content">
+        <div>
+          <span class="eyebrow">THE ART OF SOUND</span>
+          <h2>
+            Every story<br>
+            deserves its <em>own sound.</em>
+          </h2>
+        </div>
+
+        <div class="about-description">
+          <p>
+            Spirit Of The Twenties Audio is an independent
+            audio production studio dedicated to creating
+            original music and immersive sound experiences.
+          </p>
+
+          <p>
+            From cinematic compositions to detailed sound
+            effects, we transform creative visions into
+            memorable audio experiences.
+          </p>
+
+          <a href="#contact" class="text-link">
+            LET'S CREATE SOMETHING <span>↗</span>
+          </a>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- MUSIC PORTFOLIO -->
+    <section class="music-section section-padding" id="music">
+
+      <div class="section-label">
+        <span>02 / MUSIC COMPOSITION</span>
+        <span class="line"></span>
+      </div>
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">ORIGINAL MUSIC</span>
+          <h2>Music <em>Portfolio.</em></h2>
+        </div>
+
+        <p>
+          Original compositions crafted to bring
+          emotion, atmosphere and identity to every project.
+        </p>
+      </div>
+
+
+      <!-- FEATURED MUSIC -->
+      <div class="featured-project">
+
+        <div class="featured-artwork">
+          <div class="artwork-inner">
+            <span>STT / 001</span>
+            <h3>THE<br>ART OF<br>SOUND</h3>
+            <span>ORIGINAL SCORE</span>
+          </div>
+        </div>
+
+        <div class="featured-info">
+          <span class="eyebrow">FEATURED COMPOSITION</span>
+
+          <h3>Beyond The Horizon</h3>
+
+          <p>
+            An original cinematic composition exploring
+            emotion, atmosphere and storytelling.
+          </p>
+
+          <div class="audio-player">
+            <audio class="audio-element"
+              src="assets/audio/track-01.mp3"
+              preload="none"></audio>
+
+            <button class="play-button" aria-label="Play music">▶</button>
+
+            <div class="audio-details">
+              <div class="audio-progress">
+                <div class="audio-progress-fill"></div>
+              </div>
+              <div class="audio-time">
+                <span class="current-time">00:00</span>
+                <span class="duration">00:00</span>
+              </div>
+            </div>
+          </div>
+
+          <span class="track-caption">ORIGINAL SOUNDTRACK / 2026</span>
+        </div>
+
+      </div>
+
+
+      <!-- TRACK COLLECTION -->
+      <div class="track-header">
+        <h3>Selected Works</h3>
+        <span>LISTEN TO OUR COMPOSITIONS</span>
+      </div>
+
+      <div class="track-grid">
+
+        <article class="track-card">
+          <div class="track-art art-one">
+            <span>STT — 001</span>
+          </div>
+          <div class="track-info">
+            <span class="track-category">CINEMATIC</span>
+            <h3>Beyond The Horizon</h3>
+            <p>Original Cinematic Score</p>
+            <audio controls preload="none">
+              <source src="assets/audio/track-01.mp3" type="audio/mpeg">
+            </audio>
+          </div>
+        </article>
+
+        <article class="track-card">
+          <div class="track-art art-two">
+            <span>STT — 002</span>
+          </div>
+          <div class="track-info">
+            <span class="track-category">AMBIENT</span>
+            <h3>Echoes Of Silence</h3>
+            <p>Atmospheric Composition</p>
+            <audio controls preload="none">
+              <source src="assets/audio/track-02.mp3" type="audio/mpeg">
+            </audio>
+          </div>
+        </article>
+
+        <article class="track-card">
+          <div class="track-art art-three">
+            <span>STT — 003</span>
+          </div>
+          <div class="track-info">
+            <span class="track-category">ORCHESTRAL</span>
+            <h3>Rise Of A New Era</h3>
+            <p>Epic Orchestral Score</p>
+            <audio controls preload="none">
+              <source src="assets/audio/track-03.mp3" type="audio/mpeg">
+            </audio>
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- SOUND DESIGN -->
+    <section class="sound-section section-padding" id="sound-design">
+
+      <div class="section-label">
+        <span>03 / SOUND DESIGN & SFX</span>
+        <span class="line"></span>
+      </div>
+
+      <div class="sound-content">
+        <div>
+          <span class="eyebrow">BEYOND THE MUSIC</span>
+          <h2>
+            Every detail<br>
+            <em>makes a difference.</em>
+          </h2>
+        </div>
+
+        <p>
+          From subtle environmental textures to powerful
+          cinematic impacts, sound design gives every scene
+          its own identity and depth.
+        </p>
+      </div>
+
+      <div class="sound-grid">
+        <div class="sound-card">
+          <span>01</span>
+          <h3>Foley & SFX</h3>
+          <p>Detailed sound effects and realistic Foley.</p>
+        </div>
+
+        <div class="sound-card">
+          <span>02</span>
+          <h3>Environmental Sound</h3>
+          <p>Immersive ambience and atmospheric textures.</p>
+        </div>
+
+        <div class="sound-card">
+          <span>03</span>
+          <h3>Cinematic Sound Design</h3>
+          <p>Powerful sound experiences for visual storytelling.</p>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact-section section-padding" id="contact">
+
+      <span class="eyebrow">HAVE A PROJECT IN MIND?</span>
+
+      <h2>
+        Let's make<br>
+        something <em>sound amazing.</em>
+      </h2>
+
+      <p>
+        Looking for original music or professional sound design?
+        Let's talk about your next project.
+      </p>
+
+      <a href="mailto:contact@sottaudio.com" class="gold-button">
+        GET IN TOUCH <span>↗</span>
+      </a>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="footer-top">
+      <a href="#home" class="logo">
+        <span class="logo-mark">S</span>
+        <span class="logo-name">SPIRIT OF THE<br>TWENTIES AUDIO</span>
+      </a>
+
+      <div class="footer-socials">
+        <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram ↗</a>
+        <a href="https://youtube.com/" target="_blank" rel="noopener">YouTube ↗</a>
+        <a href="https://soundcloud.com/" target="_blank" rel="noopener">SoundCloud ↗</a>
       </div>
     </div>
 
-    <div class="track">
-      <img src="assets/images/track2.jpg" alt="Track artwork">
-      <div class="track-info">
-        <h3>Project Title Two</h3>
-        <p>Cinematic Composition</p>
-        <audio controls preload="none">
-          <source src="assets/audio/music2.mp3"
-                  type="audio/mpeg">
-        </audio>
-      </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> SPIRIT OF THE TWENTIES AUDIO</span>
+      <span>INDEPENDENT AUDIO PRODUCTION STUDIO</span>
     </div>
-  </section>
 
-  <section id="sfx">
-    <h2>Sound Design & SFX</h2>
-    <p>Selected sound design and audio works.</p>
-
-    <div class="track">
-      <div class="track-info">
-        <h3>Game Sound Effects</h3>
-        <p>Sound Design / Foley</p>
-        <audio controls preload="none">
-          <source src="assets/audio/sfx1.mp3"
-                  type="audio/mpeg">
-        </audio>
-      </div>
-    </div>
-  </section>
-
-  <section id="contact">
-    <h2>Let's Work Together</h2>
-    <p>Have a project in mind?</p>
-    <a href="mailto:your@email.com" class="contact-btn">
-      Contact Us
-    </a>
-  </section>
-
-  <footer>
-    <p>© 2026 Spirit Of The Twenties Audio</p>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>
